@@ -12,7 +12,8 @@ local function aplicarAjuste(som)
         eq.LowGain = 0.4
         eq.MidGain = -18
         eq.HighGain = 2
-        eq.Parent = som  end
+        eq.Parent = som
+    end
 end
 
 for _, v in pairs(game:GetDescendants()) do
