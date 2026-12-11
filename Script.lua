@@ -12,15 +12,7 @@ local function aplicarAjuste(som)
         eq.LowGain = 0.4
         eq.MidGain = -18
         eq.HighGain = 2
-        eq.Parent = som
-
-        local comp = Instance.new("CompressorSoundEffect")
-        comp.Threshold = -12
-        comp.Ratio = 2.5
-        comp.Attack = 10
-        comp.Release = 100
-        comp.Parent = som
-    end
+        eq.Parent = som  end
 end
 
 for _, v in pairs(game:GetDescendants()) do
